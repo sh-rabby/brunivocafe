@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brunivo — Artisanal Coffee Roastery</title>
+<meta name="description" content="Brunivo — refining the art of brewing. Direct-trade, small-batch artisanal coffee roasted honestly since 2014.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="scroll-progress" aria-hidden="true"><i></i></div>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="header-inner">
+    <a href="#home" class="logo" aria-label="Brunivo home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+      </span>
+      BRUNIVO
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#brews">Menu</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#reserve" class="btn btn-primary">Order Now</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= FULL-SCREEN OVERLAY MENU ================= -->
+<div class="overlay" id="overlay" aria-hidden="true">
+  <button class="overlay-close" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <div class="overlay-left">
+    <span class="overlay-eyebrow">— Navigate</span>
+    <nav class="overlay-nav" aria-label="Overlay navigation">
+      <a href="#journal"><span>Blog</span></a>
+      <a href="#reserve"><span>Reservation</span></a>
+      <a href="#brews"><span>Menu Details</span></a>
+      <a href="#journal"><span>Blog Details</span></a>
+      <a href="#visit"><span>Contact Us</span></a>
+    </nav>
+    <a href="#reserve" class="btn btn-primary overlay-book">Book Now</a>
+  </div>
+  <div class="overlay-right">
+    <div class="overlay-map" aria-hidden="true">
+      <div class="overlay-map-pin">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <div class="overlay-map-label">Brooklyn · NY</div>
+    </div>
+    <p class="overlay-quote">“Coffee is a ritual, not a routine.”</p>
+    <p class="overlay-visit"><b>Visit Us</b><span>567 Oak Avenue<br>Brooklyn, NY 11215</span></p>
+    <div class="overlay-links">
+      <a href="#home">Style Guide</a><span>·</span>
+      <a href="#home">Licenses</a><span>·</span>
+      <a href="#home">Changelog</a><span>·</span>
+      <a href="#home">Password Protected</a><span>·</span>
+      <a href="#home">404 Page</a>
+    </div>
+  </div>
+</div>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="container hero-inner" data-parallax="0.08">
+    <div class="hero-badge-pill reveal">
+      <span class="avatars" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" alt="">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100&auto=format&fit=crop" alt="">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100&auto=format&fit=crop" alt="">
+      </span>
+      <span>Trusted by 20k+ Coffee Lovers</span>
+    </div>
+    <h1>Refining the Art of Brewing</h1>
+    <p class="lead">Experience the precision of artisanal roasting. We blend direct-trade excellence with a warm, soulful atmosphere in every single cup.</p>
+    <div class="hero-cta">
+      <a href="#reserve" class="btn btn-primary">Book a Table
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+      <button class="play-btn" aria-label="Play the roastery story">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20"/></svg>
+      </button>
+      <a href="#about" class="story-link">The Roastery Story</a>
+    </div>
+  </div>
+
+  <!-- Image marquee ticker: 18 photos, varying widths, scrolling left -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1524350876685-274059332603?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1495774856032-8b90bbb32b32?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop" alt="">
+      <!-- duplicate set for a seamless loop -->
+      <img class="w-wide" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1524350876685-274059332603?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1495774856032-8b90bbb32b32?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?q=80&w=600&auto=format&fit=crop" alt="">
+      <img class="w-wide" src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff?q=80&w=700&auto=format&fit=crop" alt="">
+      <img class="w-narrow" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=500&auto=format&fit=crop" alt="">
+      <img class="w-mid" src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">The Roastery Excellence</span>
+      <h2 class="section-title">A Timeless Roast for the <em>Soul</em></h2>
+      <p class="section-sub">We began on a single hillside in 2014—a promise to roast honestly, in small batches, and never rush what heat was meant to teach. A decade later, that routine hasn't changed.</p>
+    </div>
+    <div class="about-trio reveal">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=900&auto=format&fit=crop" alt="Barista at work inside the Brunivo roastery" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1524350876685-274059332603?q=80&w=900&auto=format&fit=crop" alt="Freshly roasted coffee beans" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=900&auto=format&fit=crop" alt="A cup of black coffee on a wooden table" loading="lazy">
+    </div>
+    <div class="about-split">
+      <div class="about-split-img wipe-reveal reveal">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="Barista pouring latte art into a ceramic cup" loading="lazy">
+      </div>
+      <div class="about-split-copy reveal" data-delay="1">
+        <h3>We Don't Just Serve Coffee; We Preserve a Legacy, One Drum, One Batch, and Every Carefully Crafted Cup</h3>
+        <p class="signature">— Liam Henderson — Master Roaster</p>
+        <p>Every cup begins long before it's brewed. Our journey starts 2,000 meters above sea level, where we work directly with high-altitude organic farms rooted in generations of tradition.</p>
+      </div>
+    </div>
+    <div class="about-stats">
+      <div class="about-stat reveal">
+        <div class="about-stat-num">100%</div>
+        <div class="about-stat-label">Organic &amp; Traceable</div>
+      </div>
+      <div class="about-stat reveal" data-delay="1">
+        <div class="about-stat-num">12 yrs</div>
+        <div class="about-stat-label">Roasting Craft</div>
+      </div>
+      <div class="about-stat reveal" data-delay="2">
+        <div class="about-stat-num">30+</div>
+        <div class="about-stat-label">Partner Farms</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIGNATURE BREWS ================= -->
+<section class="section brews" id="brews">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">Curated Collections</span>
+      <h2 class="section-title">Signature Brews of the <em>Season</em></h2>
+    </div>
+    <div class="brews-grid">
+      <article class="brew reveal">
+        <div class="brew-img">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=900&auto=format&fit=crop" alt="Caramel Cold Brew in a glass with ice" loading="lazy">
+          <span class="brew-view">View Details</span>
+        </div>
+        <div class="brew-body">
+          <div class="brew-top"><h3>Caramel Cold Brew</h3><span class="brew-price">$7.50</span></div>
+          <p>Slow-steeped for 18 hours with organic Madagascar vanilla and aged oak notes.</p>
+          <div class="brew-notes">Smooth · Vanilla · Bold</div>
+        </div>
+      </article>
+      <article class="brew reveal" data-delay="1">
+        <div class="brew-img">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=900&auto=format&fit=crop" alt="Vanilla Bean Latte with latte art" loading="lazy">
+          <span class="brew-view">View Details</span>
+        </div>
+        <div class="brew-body">
+          <div class="brew-top"><h3>Vanilla Bean Latte</h3><span class="brew-price">$6.25</span></div>
+          <p>Double-shot espresso with raw forest honey and creamy steamed oat milk.</p>
+          <div class="brew-notes">Creamy · Honeyed · Smooth</div>
+        </div>
+      </article>
+      <article class="brew reveal" data-delay="2">
+        <div class="brew-img">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=900&auto=format&fit=crop" alt="Mocha Hazelnut Bliss coffee with beans" loading="lazy">
+          <span class="brew-view">View Details</span>
+        </div>
+        <div class="brew-body">
+          <div class="brew-top"><h3>Mocha Hazelnut Bliss</h3><span class="brew-price">$6.50</span></div>
+          <p>Our darkest roast paired with premium botanical tonic and fresh citrus oil.</p>
+          <div class="brew-notes">Bold · Citrus · Bright</div>
+        </div>
+      </article>
+    </div>
+    <div class="center-btn reveal">
+      <a href="#seasonal" class="btn btn-primary">Explore Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="section process" id="process">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">The Roastery Excellence</span>
+      <h2 class="section-title">Refining Every Step of the <em>Process</em></h2>
+    </div>
+    <div class="process-grid">
+      <article class="step reveal">
+        <div class="step-num">01/</div>
+        <h3>Direct Trade Only</h3>
+        <p>We bypass middlemen and work directly with high-altitude farmers to ensure maximum quality and ethical pay.</p>
+      </article>
+      <article class="step reveal" data-delay="1">
+        <div class="step-num">02/</div>
+        <h3>Small Batch Roasting</h3>
+        <p>Our vintage copper roasters allow us to control every second of the process, extracting pure, complex notes.</p>
+      </article>
+      <article class="step reveal" data-delay="2">
+        <div class="step-num">03/</div>
+        <h3>Zero Waste Ethos</h3>
+        <p>From our 100% compostable packaging to our eco-friendly brewing labs, we put the planet first.</p>
+      </article>
+      <article class="step reveal" data-delay="3">
+        <div class="step-num">04/</div>
+        <h3>Expert Craftsmanship</h3>
+        <p>Our baristas are artisans who understand the science of the pour, ensuring the perfect cup every single time.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEASONAL LIST ================= -->
+<section class="section seasonal" id="seasonal">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">The Seasonal Alchemy</span>
+      <h2 class="section-title">Signature Morning <em>Brews</em></h2>
+    </div>
+    <div class="seasonal-list reveal">
+      <a href="#brews" class="seasonal-row">
+        <span class="seasonal-num">01</span>
+        <span class="seasonal-name">Vanilla Bourbon</span>
+        <span class="seasonal-desc">Slow-steeped for 18 hours with Madagascar vanilla notes.</span>
+        <span class="seasonal-price">$7.50</span>
+      </a>
+      <a href="#brews" class="seasonal-row">
+        <span class="seasonal-num">02</span>
+        <span class="seasonal-name">Wild Honey Latte</span>
+        <span class="seasonal-desc">Double-shot espresso with raw honey and oat milk.</span>
+        <span class="seasonal-price">$5.75</span>
+      </a>
+      <a href="#brews" class="seasonal-row">
+        <span class="seasonal-num">03</span>
+        <span class="seasonal-name">Midnight Tonic</span>
+        <span class="seasonal-desc">Our darkest roast paired with botanical tonic oil.</span>
+        <span class="seasonal-price">$6.25</span>
+      </a>
+      <a href="#brews" class="seasonal-row">
+        <span class="seasonal-num">04</span>
+        <span class="seasonal-name">Floral Espresso</span>
+        <span class="seasonal-desc">A delicate single-origin blend with lavender hints.</span>
+        <span class="seasonal-price">$4.50</span>
+      </a>
+    </div>
+    <div class="fan-gallery reveal" id="seasonalGallery">
+      <img class="fan-1" src="https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=700&auto=format&fit=crop" alt="Black coffee in a ceramic cup" loading="lazy">
+      <img class="fan-2" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=700&auto=format&fit=crop" alt="Coffee and croissant on a cafe table" loading="lazy">
+      <img class="fan-3" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=700&auto=format&fit=crop" alt="Warm cafe interior with wooden tables" loading="lazy">
+      <img class="fan-4" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=700&auto=format&fit=crop" alt="Roasted coffee beans and a cup" loading="lazy">
+      <img class="fan-5" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=700&auto=format&fit=crop" alt="Pour over coffee brewing" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ================= BESPOKE AMBIENCE ================= -->
+<section class="section ambience" id="ambience">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">Bespoke Ambience</span>
+      <h2 class="section-title">A Sanctuary Built for <em>Routines</em></h2>
+      <a href="#reserve" class="btn btn-primary">Book a Spot
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+    </div>
+    <div class="scatter-gallery reveal" id="ambienceGallery">
+      <img class="sc-1" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=700&auto=format&fit=crop" alt="Brunivo cafe interior" loading="lazy">
+      <img class="sc-2" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=700&auto=format&fit=crop" alt="Quiet morning coffee at a window seat" loading="lazy">
+      <img class="sc-3" src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=700&auto=format&fit=crop" alt="Guests reading in a warm cafe" loading="lazy">
+      <img class="sc-4" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=700&auto=format&fit=crop" alt="Coffee and pastry on a wooden table" loading="lazy">
+      <img class="sc-5" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=700&auto=format&fit=crop" alt="Cafe counter with warm lighting" loading="lazy">
+    </div>
+  </div>
+  <div class="video-band reveal">
+    <img class="video-fallback" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=1800&auto=format&fit=crop" alt="Inside the Brunivo roastery cafe" loading="lazy">
+    <video id="ambienceVideo" class="video-bg" data-parallax="-0.05" data-scale="1.12" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=1800&auto=format&fit=crop">
+      <source src="https://videos.pexels.com/video-files/5529079/5529079-hd_1920_1080_30fps.mp4" type="video/mp4">
+    </video>
+    <video id="latteVideo" class="video-inset" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=800&auto=format&fit=crop" aria-label="Barista pouring latte art">
+      <source src="https://videos.pexels.com/video-files/6758573/6758573-hd_1920_1080_24fps.mp4" type="video/mp4">
+    </video>
+    <button class="video-pause" type="button" data-video="ambienceVideo" aria-pressed="false">❚❚ Pause video</button>
+  </div>
+</section>
+
+<!-- ================= FOUNDER / CRAFT ================= -->
+<section class="section founder" id="founder">
+  <div class="container">
+    <div class="founder-grid">
+      <div class="founder-img wipe-reveal reveal">
+        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1000&auto=format&fit=crop" alt="Smiling woman holding a cup of coffee" loading="lazy">
+      </div>
+      <div class="founder-copy reveal" data-delay="1">
+        <h2>We Refine the Daily Craft, Transform Single Beans Into <em>Timeless Masterpieces</em>, and Brew Lasting Legacies</h2>
+        <p class="founder-quote">“Coffee is the silent language of craft. We speak it fluently through every roast we create.”</p>
+        <div class="founder-who">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Portrait of Liam Henderson" loading="lazy">
+          <div><b>Liam Henderson</b><span>Founder &amp; Roaster</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="craft-stats">
+      <div class="craft-stat reveal">
+        <div class="craft-num">001</div>
+        <div class="stat-num" data-count="30" data-suffix="+">0+</div>
+        <p>Years of refining the artisanal science of roasting.</p>
+      </div>
+      <div class="craft-stat reveal" data-delay="1">
+        <div class="craft-num">002</div>
+        <div class="stat-num" data-count="250" data-suffix="k+">0k+</div>
+        <p>Cups of specialty coffee served to our global collective.</p>
+      </div>
+      <div class="craft-stat reveal" data-delay="2">
+        <div class="craft-num">003</div>
+        <div class="stat-num" data-count="99" data-suffix="%">0%</div>
+        <p>Client satisfaction across thousands of daily routines.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section testimonials" id="stories">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">Voice of the Collective</span>
+      <h2 class="section-title">Stories Siped and <em>Shared</em></h2>
+    </div>
+    <div class="testi-shell reveal">
+      <div class="testi-viewport">
+        <div class="testi-track">
+          <article class="testi">
+            <div class="testi-quote">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <blockquote>Brunivo isn't just a cafe; it's a minimal sanctuary. The Vanilla Oak roast is the highlight of my morning routine.</blockquote>
+              <div class="testi-author">
+                <div class="who"><b>Julian Vance</b><span>Architect &amp; Morning Purist</span></div>
+              </div>
+            </div>
+            <div class="testi-photo">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=700&auto=format&fit=crop" alt="Portrait of Julian Vance" loading="lazy">
+            </div>
+          </article>
+          <article class="testi">
+            <div class="testi-quote">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <blockquote>Finally, a roastery that understands the science of the bean. Every sip reveals a complex and poetic flavor depth.</blockquote>
+              <div class="testi-author">
+                <div class="who"><b>Elena Gilbert</b><span>Lifestyle Coffee Critic</span></div>
+              </div>
+            </div>
+            <div class="testi-photo">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=700&auto=format&fit=crop" alt="Portrait of Elena Gilbert" loading="lazy">
+            </div>
+          </article>
+          <article class="testi">
+            <div class="testi-quote">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <blockquote>The best space for connection and clarity. A beautifully designed pause in the heart of the city.</blockquote>
+              <div class="testi-author">
+                <div class="who"><b>Liam Henderson</b><span>Product Design Director</span></div>
+              </div>
+            </div>
+            <div class="testi-photo">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=700&auto=format&fit=crop" alt="Portrait of Liam Henderson" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="testi-nav">
+        <button class="testi-arrow testi-prev" aria-label="Previous testimonial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        </button>
+        <div class="testi-progress"><span class="testi-current">01</span><span class="testi-bar"><i></i></span><span>03</span></div>
+        <div class="testi-dots" role="tablist" aria-label="Testimonial navigation"></div>
+        <button class="testi-arrow testi-next" aria-label="Next testimonial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INVITATION / RESERVATION ================= -->
+<section class="invite" id="reserve">
+  <img class="invite-fallback" src="https://images.unsplash.com/photo-1495774856032-8b90bbb32b32?q=80&w=1800&auto=format&fit=crop" alt="Dark cappuccino with latte art" loading="lazy">
+  <video id="inviteVideo" class="invite-bg" data-parallax="-0.05" data-scale="1.12" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1495774856032-8b90bbb32b32?q=80&w=1800&auto=format&fit=crop">
+    <source src="https://videos.pexels.com/video-files/11512194/11512194-hd_1920_1080_25fps.mp4" type="video/mp4">
+  </video>
+  <div class="invite-wipe" aria-hidden="true"></div>
+  <button class="video-pause invite-pause" type="button" data-video="inviteVideo" aria-pressed="false">❚❚ Pause video</button>
+  <div class="container invite-inner reveal">
+    <span class="eyebrow">The Sanctuary Invitation</span>
+    <h2>Find Your Table in the <em>Routine</em></h2>
+    <p>Experience artisanal roasting in a space designed for clarity. Reserve your corner for a quiet morning or a shared afternoon.</p>
+    <a href="#visit" class="btn btn-primary">Reserve a Spot
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ================= JOURNAL ================= -->
+<section class="section journal" id="journal">
+  <div class="container">
+    <div class="section-head split reveal">
+      <div>
+        <span class="eyebrow">The Caffeine Journal</span>
+        <h2 class="section-title">Stories From the Origins of <em>Brew</em></h2>
+      </div>
+      <a href="#journal" class="btn btn-outline">More Articles
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+    </div>
+    <div class="journal-grid">
+      <article class="post reveal">
+        <div class="post-img">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1000&auto=format&fit=crop" alt="Fresh coffee beans at high altitude" loading="lazy">
+          <div class="post-overlay">
+            <span class="cat">Roastery Insights</span>
+            <h3>How Fresh Beans Shape Every Cup Daily</h3>
+          </div>
+        </div>
+        <p class="post-excerpt">Discover how fresh beans improve aroma, flavor, and every sip from your favorite coffee brew.</p>
+      </article>
+      <article class="post reveal" data-delay="1">
+        <div class="post-img">
+          <img src="https://images.unsplash.com/photo-1524350876685-274059332603?q=80&w=1000&auto=format&fit=crop" alt="Barista pouring coffee in the roastery" loading="lazy">
+          <div class="post-overlay">
+            <span class="cat">Artisan Craft</span>
+            <h3>How Baristas Create A Better Coffee Visit</h3>
+          </div>
+        </div>
+        <p class="post-excerpt">The small rituals behind the counter that turn a quick stop into the best part of your day.</p>
+      </article>
+      <article class="post reveal" data-delay="2">
+        <div class="post-img">
+          <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=1000&auto=format&fit=crop" alt="Espresso and pour over coffee side by side" loading="lazy">
+          <div class="post-overlay">
+            <span class="cat">Brewing Guides</span>
+            <h3>Espresso or Pour Over Which Fits You Best</h3>
+          </div>
+        </div>
+        <p class="post-excerpt">Two paths to the same perfect cup — how to choose the brew method that fits your mornings.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOCATIONS ================= -->
+<section class="section visit" id="visit">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">Visit Our Sanctuaries</span>
+      <h2 class="section-title">Find Our Brew in the Heart of <em>NYC</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-copy reveal">
+        <div class="visit-block">
+          <span class="visit-label">The Roastery</span>
+          <p>567 Oak Avenue<br>Brooklyn, NY 11215</p>
+        </div>
+        <div class="visit-block">
+          <span class="visit-label">Opening Hours</span>
+          <p>Mon — Sun<br>07:00 AM — 10:30 PM</p>
+        </div>
+        <a href="#reserve" class="btn btn-primary">Reserve a Spot
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+      <div class="visit-img wipe-reveal reveal" data-delay="1">
+        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=1200&auto=format&fit=crop" alt="Warm interior of the Brunivo cafe in Brooklyn" loading="lazy">
+        <div class="visit-status">
+          <span class="visit-label">Current Status</span>
+          <p><span class="status-dot" aria-hidden="true"></span>Open for brewing. Fresh batches ready for your arrival.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer reveal">
+  <div class="footer-top">
+    <div class="container footer-top-grid">
+      <h2 class="footer-headline">Brewing the Next Chapter <em>Everyday</em></h2>
+      <div class="footer-newsletter">
+        <span class="footer-eyebrow">The Journal Edition</span>
+        <p>Monthly notes on new blends, brew techniques, and first access to seasonal drops.</p>
+        <form class="newsletter" action="#" method="post" novalidate>
+          <input type="email" name="email" placeholder="Enter Your Email" aria-label="Email address" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <p class="form-msg" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-cols">
+    <div class="container footer-cols-grid">
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#brews">Menu</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Template Info</h4>
+        <ul>
+          <li><a href="#home">Style Guide</a></li>
+          <li><a href="#home">Licenses</a></li>
+          <li><a href="#home">Changelog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="Twitter / X">Twitter / X</a></li>
+          <li><a href="#" aria-label="Behance">Behance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sanctuary</h4>
+        <address>567 Oak Avenue<br>Brooklyn, NY 11215<br>United States</address>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <div class="footer-wordmark" aria-hidden="true">Brunivo</div>
+      <p class="footer-credit">Made with ❤️ by <a href="https://websolutions.tech/" target="_blank" rel="noopener">Web Solutions</a></p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
